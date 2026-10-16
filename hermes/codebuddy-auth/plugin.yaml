@@ -1,0 +1,5 @@
+name: codebuddy-provider
+kind: model-provider
+version: 1.0.0
+description: Tencent CodeBuddy account login (OAuth) - DeepSeek/GLM/Kimi/Hunyuan on your CodeBuddy credits
+author: kangxn

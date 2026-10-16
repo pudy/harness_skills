@@ -9,5 +9,6 @@
 | `pi/codebuddy-auth` | pi | 扩展 (extension) |
 | `opencode/balance` | opencode | TUI 插件 (plugin) |
 | `opencode/codebuddy-auth` | opencode | 部署配置 (config 模板) |
+| `hermes/codebuddy-auth` | Hermes | 模型提供方插件 (plugin) |
 
 详见各项目目录下的 README。
