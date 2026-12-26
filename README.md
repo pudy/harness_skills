@@ -10,5 +10,7 @@
 | `opencode/balance` | opencode | TUI 插件 (plugin) |
 | `opencode/codebuddy-auth` | opencode | 部署配置 (config 模板) |
 | `hermes/codebuddy-auth` | Hermes | 模型提供方插件 (plugin) |
+| [`shared/review-ai-video`](shared/review-ai-video/) | 跨平台 | 通用视频审片 (skill) |
+| [`shared/make-video-letter`](shared/make-video-letter/) | 跨平台 | 个性化视频信制作 (skill) |
 
 详见各项目目录下的 README。
